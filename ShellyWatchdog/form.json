@@ -1,0 +1,122 @@
+{
+  "elements": [
+    {
+      "type": "CheckBox",
+      "name": "Enabled",
+      "caption": "Watchdog aktiv"
+    },
+    {
+      "type": "NumberSpinner",
+      "name": "CheckInterval",
+      "caption": "Prüfintervall",
+      "suffix": "Sekunden",
+      "minimum": 10
+    },
+    {
+      "type": "NumberSpinner",
+      "name": "OfflineMinutes",
+      "caption": "Wartezeit bis zum ersten Neustart",
+      "suffix": "Minuten",
+      "minimum": 1
+    },
+    {
+      "type": "NumberSpinner",
+      "name": "RetryMinutes",
+      "caption": "Abstand zwischen Neustartversuchen",
+      "suffix": "Minuten",
+      "minimum": 1
+    },
+    {
+      "type": "NumberSpinner",
+      "name": "MaxAttempts",
+      "caption": "Maximale Neustartversuche je Offline-Phase",
+      "minimum": 1
+    },
+    {
+      "type": "CheckBox",
+      "name": "UseAuthentication",
+      "caption": "HTTP-Authentifizierung verwenden"
+    },
+    {
+      "type": "ValidationTextBox",
+      "name": "Username",
+      "caption": "Benutzername"
+    },
+    {
+      "type": "PasswordTextBox",
+      "name": "Password",
+      "caption": "Passwort"
+    },
+    {
+      "type": "List",
+      "name": "Devices",
+      "caption": "Shelly-Geräte",
+      "rowCount": 6,
+      "add": true,
+      "delete": true,
+      "sort": {
+        "column": "name",
+        "direction": "ascending"
+      },
+      "columns": [
+        {
+          "caption": "Bezeichnung",
+          "name": "name",
+          "width": "auto",
+          "add": "",
+          "edit": {
+            "type": "ValidationTextBox"
+          }
+        },
+        {
+          "caption": "IP-Adresse",
+          "name": "ip",
+          "width": "150px",
+          "add": "",
+          "edit": {
+            "type": "ValidationTextBox"
+          }
+        },
+        {
+          "caption": "Generation",
+          "name": "generation",
+          "width": "130px",
+          "add": "gen2",
+          "edit": {
+            "type": "Select",
+            "options": [
+              {
+                "caption": "Gen1",
+                "value": "gen1"
+              },
+              {
+                "caption": "Gen2 / Gen3 / Plus / Pro",
+                "value": "gen2"
+              }
+            ]
+          }
+        },
+        {
+          "caption": "Variable Erreichbar",
+          "name": "reachableID",
+          "width": "200px",
+          "add": 0,
+          "edit": {
+            "type": "SelectVariable",
+            "validVariableTypes": [0]
+          }
+        }
+      ]
+    },
+    {
+      "type": "Label",
+      "caption": "Die ausgewählte Variable muss die Boolean-Variable „Erreichbar“ des jeweiligen Shelly sein."
+    },
+    {
+      "type": "Label",
+      "caption": "Der Neustart per HTTP funktioniert nur, wenn der Shelly unter seiner IP-Adresse noch erreichbar ist."
+    }
+  ],
+  "actions": [],
+  "status": []
+}
