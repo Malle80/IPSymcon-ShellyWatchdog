@@ -1,0 +1,12 @@
+{
+    "id": "{B7C26C18-8C7A-4E3E-9E63-72A42A87C31D}",
+    "author": "Malle",
+    "name": "Shelly Watchdog",
+    "url": "https://github.com/Malle80/IPSymcon-ShellyWatchdog",
+    "compatibility": {
+        "version": "6.0"
+    },
+    "version": "1.0",
+    "build": 1,
+    "date": 0
+}
